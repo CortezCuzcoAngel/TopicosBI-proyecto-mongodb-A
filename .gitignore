@@ -1,0 +1,8 @@
+myenv/
+venv/
+*.pyc
+__pycache__/
+.DS_Store
+.ipynb_checkpoints/
+.env
+.vscode/
